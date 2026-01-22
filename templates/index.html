@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Breast Cancer Prediction</title>
+</head>
+<body>
+    <h2>Breast Cancer Prediction System</h2>
+    <p><em>This system is for educational purposes only.</em></p>
+
+    <form method="POST">
+        <input name="radius_mean" placeholder="Radius Mean" required><br>
+        <input name="texture_mean" placeholder="Texture Mean" required><br>
+        <input name="perimeter_mean" placeholder="Perimeter Mean" required><br>
+        <input name="area_mean" placeholder="Area Mean" required><br>
+        <input name="concavity_mean" placeholder="Concavity Mean" required><br>
+
+        <button type="submit">Predict</button>
+    </form>
+
+    {% if prediction %}
+        <h3>Prediction Result: {{ prediction }}</h3>
+    {% endif %}
+</body>
+</html>

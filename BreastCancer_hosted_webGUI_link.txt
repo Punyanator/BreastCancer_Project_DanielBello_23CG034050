@@ -1,0 +1,6 @@
+Name: Daniel Bello
+Matric Number: 23CG034050
+Machine Learning Algorithm Used: Logistic Regression
+Model Persistence Method: Joblib
+Live URL: https://your-render-link.onrender.com
+GitHub Repository: https://github.com/Punyanator/BreastCancer_Project_DanielBello_23CG034050.git
